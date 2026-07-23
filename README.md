@@ -57,5 +57,3 @@ Untuk menjalankan proyek ini, Anda perlu menjalankan kedua komponen secara terpi
     streamlit run visualizer/app.py
     ```
     Aplikasi Streamlit akan terbuka di browser Anda (biasanya `http://localhost:8501`).
-
-Sekarang, setiap gambar yang Anda unggah di aplikasi Streamlit akan secara otomatis dikirimkan ke `AI-Service` untuk diproses, dan hasilnya akan ditampilkan di Streamlit.
