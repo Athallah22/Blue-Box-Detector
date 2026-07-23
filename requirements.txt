@@ -1,0 +1,8 @@
+streamlit
+opencv-python
+numpy
+Pillow
+fastapi
+uvicorn
+python-multipart
+requests
